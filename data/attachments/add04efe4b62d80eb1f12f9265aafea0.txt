@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Cards/
+{"status":"success","data":{"id":8,"fullName":"Melissa Wong","cardNum":4718022349951111,"expMonth":8,"expYear":2091,"UserId":25,"updatedAt":"2026-11-29T09:38:58.341Z","createdAt":"2026-11-29T09:38:58.341Z"}}

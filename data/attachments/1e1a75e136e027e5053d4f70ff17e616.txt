@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":9,"fullName":"Peter Anderson","mobileNum":4831227063,"zipCode":"89930","streetAddress":"610 Estes Parkways Suite 687","city":"East Diane","state":"Kansas","country":"Fiji","UserId":30,"updatedAt":"2026-11-29T09:38:58.585Z","createdAt":"2026-11-29T09:38:58.585Z"}}

@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Daniel Meyer","mobileNum":8700725197,"zipCode":"23694","streetAddress":"5936 Sarah Key","city":"Leeshire","state":"Texas","country":"Saint Pierre and Miquelon","UserId":22,"updatedAt":"2026-11-29T09:39:19.314Z","createdAt":"2026-11-29T09:39:19.314Z"}}
