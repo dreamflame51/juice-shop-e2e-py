@@ -1,0 +1,2 @@
+200 http://localhost:3000/api/BasketItems/
+{"status":"success","data":{"id":10,"ProductId":1,"BasketId":7,"quantity":1,"updatedAt":"2026-11-30T10:48:29.140Z","createdAt":"2026-11-30T10:48:29.140Z"}}

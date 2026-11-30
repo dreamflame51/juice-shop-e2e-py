@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":9,"fullName":"Lisa Cabrera","mobileNum":1259908553,"zipCode":"94689","streetAddress":"59974 Bryant Haven","city":"New Jenniferborough","state":"Alabama","country":"Azerbaijan","UserId":29,"updatedAt":"2026-11-30T10:48:29.415Z","createdAt":"2026-11-30T10:48:29.415Z"}}

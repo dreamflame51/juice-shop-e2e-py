@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Connie Scott","mobileNum":9640789412,"zipCode":"90324","streetAddress":"0010 David Turnpike Apt. 819","city":"Perezstad","state":"Virginia","country":"Ghana","UserId":22,"updatedAt":"2026-11-30T10:48:44.413Z","createdAt":"2026-11-30T10:48:44.413Z"}}

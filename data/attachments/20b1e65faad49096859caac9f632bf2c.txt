@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":8,"fullName":"Christine Williams","mobileNum":9329095024,"zipCode":"52064","streetAddress":"192 Gutierrez Orchard Apt. 847","city":"Englishburgh","state":"Iowa","country":"Tokelau","UserId":25,"updatedAt":"2026-11-30T10:48:29.219Z","createdAt":"2026-11-30T10:48:29.219Z"}}

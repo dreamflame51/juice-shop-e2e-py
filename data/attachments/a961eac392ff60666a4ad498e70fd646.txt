@@ -1,0 +1,2 @@
+201 http://localhost:3000/api/Addresss/
+{"status":"success","data":{"id":7,"fullName":"Alexandra Harmon","mobileNum":5263932262,"zipCode":"63514","streetAddress":"41016 Mckay Club","city":"East Stephanieside","state":"Illinois","country":"Japan","UserId":22,"updatedAt":"2026-11-30T10:48:29.070Z","createdAt":"2026-11-30T10:48:29.070Z"}}
